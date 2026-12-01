@@ -1,5 +1,3 @@
-<<<<<<< HEAD
-=======
 # ShowerForge
 
 **Fast Conditional Generative Surrogate for High-Energy Calorimeter Shower Simulation**
