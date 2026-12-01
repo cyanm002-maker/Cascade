@@ -1,0 +1,4 @@
+LINK_OF_EPOC05=https://www.mediafire.com/file/vjojddrvf6g3af0/flow_mlp_ep05.pt/file 
+LINK_OF_EPOC15=https://www.mediafire.com/file/tmft1zxhfeioloj/flow_mlp_ep15.pt/file 
+
+//this are the link of the file that was trained in flow-matching model with a epoch of 5 and 15 this contain .pt files
